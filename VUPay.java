@@ -1,4 +1,4 @@
-package IsraelTshimanga.VUPay
+package IsraelTshimanga.VUPay;
 
 import java.util.Scanner;
 
